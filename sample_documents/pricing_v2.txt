@@ -1,0 +1,6 @@
+Pricing Policy
+
+Premium users get 250 API calls per day.
+Enterprise users get unlimited API calls.
+Unused API calls do not roll over to the next day.
+

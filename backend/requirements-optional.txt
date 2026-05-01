@@ -1,0 +1,7 @@
+# Optional production/local-quality extras.
+# Install with: pip install -r backend/requirements-optional.txt
+chromadb>=0.5.5
+sentence-transformers>=3.0.1
+psycopg2-binary>=2.9.9
+alembic>=1.13.2
+

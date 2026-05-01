@@ -1,0 +1,6 @@
+Release Note: Enterprise SSO
+
+We launched SSO login for enterprise users.
+Administrators can configure single sign-on from the enterprise security settings page.
+This update should be reflected in support documentation before customer-facing retrieval is trusted.
+
